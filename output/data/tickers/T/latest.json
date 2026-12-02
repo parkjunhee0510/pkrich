@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "ticker": "T",
   "payload": {
     "ticker": "T",
@@ -75,36 +75,36 @@
     ],
     "signal_or_takeaway": "중립 경계 — 2026-07-22 실적 발표 전 약세와 저점 근처 변동성 확대 | 진입 트리거 23.66 상향 돌파 | 목표 26.12/26.41달러 | 손절 22.59달러",
     "data_snapshot": {
-      "Price": "23.10 USD",
-      "Daily Change": "-0.47%",
-      "Market Cap": "155.61B",
-      "Trailing P/E": "12.29",
-      "EPS": "1.88",
+      "Price": "22.77 USD",
+      "Daily Change": "-1.43%",
+      "Market Cap": "153.39B",
+      "Trailing P/E": "12.38",
+      "EPS": "1.84",
       "52W High": "29.44",
       "52W Low": "19.89",
-      "50D SMA": "22.91",
-      "200D SMA": "24.66",
-      "Volume": "76702800",
-      "3M Avg Volume": "45.52M",
-      "Price/Book": "1.46",
-      "Dividend Yield": "4.81%",
+      "50D SMA": "22.85",
+      "200D SMA": "24.63",
+      "Volume": "40119800",
+      "3M Avg Volume": "45.96M",
+      "Price/Book": "1.44",
+      "Dividend Yield": "4.87%",
       "Sector": "Communication Services",
-      "Open": "22.86",
-      "High": "23.25",
-      "Low": "22.75",
-      "Close": "23.10",
+      "Open": "23.05",
+      "High": "23.07",
+      "Low": "22.08",
+      "Close": "22.77",
       "RS vs Sector ETF": "-5.07%"
     },
     "fundamentals": {
-      "market_cap": "155.61B",
-      "trailing_pe": "12.29",
-      "eps": "1.88",
+      "market_cap": "153.39B",
+      "trailing_pe": "12.38",
+      "eps": "1.84",
       "forward_eps": "2.60",
       "earnings_growth": "-90.40% YoY",
-      "price_to_book": "1.46",
-      "dividend_yield": "4.81%",
-      "volume": "76702800",
-      "avg_volume_3m": "45.52M",
+      "price_to_book": "1.44",
+      "dividend_yield": "4.87%",
+      "volume": "40119800",
+      "avg_volume_3m": "45.96M",
       "52w_high": "29.44",
       "52w_low": "19.89",
       "short_float_pct": "2.13%",
@@ -113,8 +113,8 @@
       "analyst_recommendation": "Buy",
       "analyst_count": "23명",
       "held_by_insiders": "0.11%",
-      "held_by_institutions": "68.31%",
-      "implied_volatility": "32.5%"
+      "held_by_institutions": "68.32%",
+      "implied_volatility": "1.6%"
     },
     "earnings_setup": {
       "forward_eps": "2.55 USD/share",
@@ -143,15 +143,15 @@
       "pattern_note": "최근 1개 분기 연속 상회 · 최근 3개 분기 서프라이즈 추세 안정 · 평균 서프라이즈 +0.0%"
     },
     "price_action": {
-      "atr_14d": "0.48",
-      "atr_percent": "2.08%",
-      "relative_volume": "1.68x",
-      "gap_percent": "-1.51%",
-      "price_vs_sma50": "+0.85%",
-      "price_vs_sma200": "-6.31%",
-      "week52_position": "34%",
+      "atr_14d": "0.53",
+      "atr_percent": "2.32%",
+      "relative_volume": "0.85x",
+      "gap_percent": "-0.24%",
+      "price_vs_sma50": "-0.36%",
+      "price_vs_sma200": "-7.54%",
+      "week52_position": "30%",
       "rs_vs_spy": "N/A",
-      "rs_vs_sector_etf": "-1.48%"
+      "rs_vs_sector_etf": "-4.40%"
     },
     "quarterly_financials": [
       {
@@ -224,11 +224,11 @@
     },
     "options_summary": {
       "expiry": "2026-12-04",
-      "implied_volatility": "32.5%",
-      "atm_call_iv": "35.2%",
-      "atm_put_iv": "29.9%",
-      "put_call_ratio": "0.50x",
-      "iv_percentile_30d": "9th",
+      "implied_volatility": "1.6%",
+      "atm_call_iv": "3.1%",
+      "atm_put_iv": "0.0%",
+      "put_call_ratio": "0.29x",
+      "iv_percentile_30d": "55th",
       "tone": "neutral",
       "unusual_activity": "PUT $40, vol 4, OI 대비 100% ; CALL $40, vol 40, OI 대비 35%",
       "oi_change": "N/A"
@@ -384,8 +384,8 @@
       }
     },
     "period_changes": {
-      "7d": "+3.59%",
-      "30d": "+7.89%"
+      "7d": "-0.48%",
+      "30d": "+6.35%"
     },
     "sec_filing_tags": [
       "실적",
@@ -493,5 +493,5 @@
       }
     }
   },
-  "intraday_refreshed_at": "2026-12-01T04:21:48"
+  "intraday_refreshed_at": "2026-12-02T12:06:04"
 }
