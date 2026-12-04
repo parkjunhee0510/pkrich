@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "ticker": "HUM",
   "payload": {
     "ticker": "HUM",
@@ -75,36 +75,36 @@
     ],
     "signal_or_takeaway": "중립 관찰 — [실적] HUMANA INC, 10-Q 분기 실적 관련 보고서를 SEC에 제출 | 진입 트리거 338.77–361.39 | 목표 351.88/367.04 | 손절 SMA50(241.02 USD) (R:R 0.0R)",
     "data_snapshot": {
-      "Price": "431.75 USD",
-      "Daily Change": "-0.11%",
-      "Market Cap": "51.85B",
-      "Trailing P/E": "42.12",
-      "EPS": "10.25",
+      "Price": "429.61 USD",
+      "Daily Change": "-0.50%",
+      "Market Cap": "51.60B",
+      "Trailing P/E": "42.04",
+      "EPS": "10.22",
       "52W High": "462.87",
       "52W Low": "163.11",
-      "50D SMA": "412.47",
-      "200D SMA": "330.68",
-      "Volume": "1662500",
-      "3M Avg Volume": "1.52M",
-      "Price/Book": "2.75",
+      "50D SMA": "413.61",
+      "200D SMA": "331.90",
+      "Volume": "1070741",
+      "3M Avg Volume": "1.53M",
+      "Price/Book": "2.74",
       "Dividend Yield": "0.82%",
       "Sector": "Healthcare",
-      "Open": "435.27",
-      "High": "441.32",
-      "Low": "430.35",
-      "Close": "431.75",
+      "Open": "439.34",
+      "High": "440.52",
+      "Low": "427.99",
+      "Close": "429.61",
       "RS vs Sector ETF": "+20.69%"
     },
     "fundamentals": {
-      "market_cap": "51.85B",
-      "trailing_pe": "42.12",
-      "eps": "10.25",
+      "market_cap": "51.60B",
+      "trailing_pe": "42.04",
+      "eps": "10.22",
       "forward_eps": "18.62",
       "earnings_growth": "-17.90% YoY",
-      "price_to_book": "2.75",
+      "price_to_book": "2.74",
       "dividend_yield": "0.82%",
-      "volume": "1662500",
-      "avg_volume_3m": "1.52M",
+      "volume": "1070741",
+      "avg_volume_3m": "1.53M",
       "52w_high": "462.87",
       "52w_low": "163.11",
       "short_float_pct": "2.66%",
@@ -113,8 +113,8 @@
       "analyst_recommendation": "Buy",
       "analyst_count": "25명",
       "held_by_insiders": "0.22%",
-      "held_by_institutions": "99.63%",
-      "implied_volatility": "0.4%"
+      "held_by_institutions": "99.65%",
+      "implied_volatility": "35.6%"
     },
     "earnings_setup": {
       "forward_eps": "15.71 USD/share",
@@ -143,15 +143,15 @@
       "pattern_note": "최근 4개 분기 서프라이즈 추세 안정 · 평균 서프라이즈 +0.1%"
     },
     "price_action": {
-      "atr_14d": "21.35",
-      "atr_percent": "4.95%",
-      "relative_volume": "1.09x",
-      "gap_percent": "+0.71%",
-      "price_vs_sma50": "+4.67%",
-      "price_vs_sma200": "+30.57%",
-      "week52_position": "90%",
+      "atr_14d": "21.13",
+      "atr_percent": "4.92%",
+      "relative_volume": "0.70x",
+      "gap_percent": "+1.76%",
+      "price_vs_sma50": "+3.87%",
+      "price_vs_sma200": "+29.44%",
+      "week52_position": "89%",
       "rs_vs_spy": "N/A",
-      "rs_vs_sector_etf": "+7.19%"
+      "rs_vs_sector_etf": "+5.18%"
     },
     "quarterly_financials": [
       {
@@ -224,11 +224,11 @@
     },
     "options_summary": {
       "expiry": "2026-12-04",
-      "implied_volatility": "0.4%",
-      "atm_call_iv": "0.8%",
-      "atm_put_iv": "0.0%",
-      "put_call_ratio": "2.63x",
-      "iv_percentile_30d": "34th",
+      "implied_volatility": "35.6%",
+      "atm_call_iv": "56.7%",
+      "atm_put_iv": "14.4%",
+      "put_call_ratio": "2.64x",
+      "iv_percentile_30d": "3th",
       "tone": "neutral",
       "unusual_activity": "PUT $360, vol 144, OI 대비 82% ; PUT $320, vol 58, OI 대비 112% ; PUT $280, vol 10, OI 대비 37%",
       "oi_change": "N/A"
@@ -384,8 +384,8 @@
       }
     },
     "period_changes": {
-      "7d": "+6.21%",
-      "30d": "+2.95%"
+      "7d": "+5.96%",
+      "30d": "+1.14%"
     },
     "sec_filing_tags": [
       "실적",
@@ -493,5 +493,5 @@
       }
     }
   },
-  "intraday_refreshed_at": "2026-12-04T09:05:17"
+  "intraday_refreshed_at": "2026-12-04T21:46:30"
 }
