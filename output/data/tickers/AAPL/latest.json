@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "ticker": "AAPL",
   "payload": {
     "ticker": "AAPL",
@@ -72,36 +72,36 @@
     ],
     "signal_or_takeaway": "매수 관찰 — 긍정적 뉴스 톤과 52주 고점 인근 유지 | 진입 트리거 307.34 상향 유지 | 목표 310.51/315.93달러 | 손절 278.95달러",
     "data_snapshot": {
-      "Price": "354.05 USD",
-      "Daily Change": "+1.31%",
-      "Market Cap": "5.15T",
-      "Trailing P/E": "39.43",
-      "EPS": "8.98",
+      "Price": "352.27 USD",
+      "Daily Change": "-0.50%",
+      "Market Cap": "5.12T",
+      "Trailing P/E": "38.92",
+      "EPS": "9.05",
       "52W High": "360.83",
       "52W Low": "243.42",
-      "50D SMA": "344.87",
-      "200D SMA": "307.45",
-      "Volume": "37178375",
-      "3M Avg Volume": "43.66M",
-      "Price/Book": "45.90",
+      "50D SMA": "345.18",
+      "200D SMA": "307.89",
+      "Volume": "31622700",
+      "3M Avg Volume": "43.22M",
+      "Price/Book": "45.67",
       "Dividend Yield": "0.31%",
       "Sector": "Technology",
-      "Open": "350.63",
-      "High": "354.70",
-      "Low": "348.16",
-      "Close": "354.05",
+      "Open": "353.56",
+      "High": "353.85",
+      "Low": "348.14",
+      "Close": "352.27",
       "RS vs Sector ETF": "+2.16%"
     },
     "fundamentals": {
-      "market_cap": "5.15T",
-      "trailing_pe": "39.43",
-      "eps": "8.98",
-      "forward_eps": "10.58",
+      "market_cap": "5.12T",
+      "trailing_pe": "38.92",
+      "eps": "9.05",
+      "forward_eps": "10.57",
       "earnings_growth": "+14.10% YoY",
-      "price_to_book": "45.90",
+      "price_to_book": "45.67",
       "dividend_yield": "0.31%",
-      "volume": "37178375",
-      "avg_volume_3m": "43.66M",
+      "volume": "31622700",
+      "avg_volume_3m": "43.22M",
       "52w_high": "360.83",
       "52w_low": "243.42",
       "short_float_pct": "0.99%",
@@ -111,7 +111,7 @@
       "analyst_count": "38명",
       "held_by_insiders": "1.69%",
       "held_by_institutions": "66.50%",
-      "implied_volatility": "26.3%"
+      "implied_volatility": "29.8%"
     },
     "earnings_setup": {
       "forward_eps": "9.61 USD/share",
@@ -140,15 +140,15 @@
       "pattern_note": "최근 4개 분기 서프라이즈 추세 안정 · 평균 서프라이즈 +0.1%"
     },
     "price_action": {
-      "atr_14d": "7.47",
-      "atr_percent": "2.11%",
-      "relative_volume": "0.85x",
-      "gap_percent": "+0.33%",
-      "price_vs_sma50": "+2.66%",
-      "price_vs_sma200": "+15.16%",
-      "week52_position": "94%",
+      "atr_14d": "7.54",
+      "atr_percent": "2.14%",
+      "relative_volume": "0.71x",
+      "gap_percent": "-0.14%",
+      "price_vs_sma50": "+2.05%",
+      "price_vs_sma200": "+14.41%",
+      "week52_position": "93%",
       "rs_vs_spy": "N/A",
-      "rs_vs_sector_etf": "+7.66%"
+      "rs_vs_sector_etf": "+5.92%"
     },
     "quarterly_financials": [
       {
@@ -220,12 +220,12 @@
       "watch_period": "2026-07-30 실적 발표 전까지"
     },
     "options_summary": {
-      "expiry": "2026-12-09",
-      "implied_volatility": "26.3%",
-      "atm_call_iv": "25.6%",
-      "atm_put_iv": "27.0%",
-      "put_call_ratio": "1.44x",
-      "iv_percentile_30d": "6th",
+      "expiry": "2026-12-11",
+      "implied_volatility": "29.8%",
+      "atm_call_iv": "30.9%",
+      "atm_put_iv": "28.7%",
+      "put_call_ratio": "1.11x",
+      "iv_percentile_30d": "7th",
       "tone": "neutral",
       "unusual_activity": "PUT $430, vol 6, OI 대비 67% ; PUT $450, vol 1, OI 대비 100%",
       "oi_change": "N/A"
@@ -396,8 +396,8 @@
       }
     },
     "period_changes": {
-      "7d": "+0.81%",
-      "30d": "+3.04%"
+      "7d": "+0.31%",
+      "30d": "+0.45%"
     },
     "sec_filing_tags": [
       "실적",
@@ -505,5 +505,5 @@
       }
     }
   },
-  "intraday_refreshed_at": "2026-12-09T00:29:16"
+  "intraday_refreshed_at": "2026-12-10T04:50:08"
 }
