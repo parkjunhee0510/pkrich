@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "ticker": "KO",
   "payload": {
     "ticker": "KO",
@@ -75,36 +75,36 @@
     ],
     "signal_or_takeaway": "매수 유지 — 방어주 내 안정적 위치와 완만한 상승 추세 | 진입 트리거 79.48 지지 확인 | 목표 81.76/82.66달러 | 손절 77.91달러",
     "data_snapshot": {
-      "Price": "93.33 USD",
-      "Daily Change": "-0.11%",
-      "Market Cap": "401.50B",
-      "Trailing P/E": "27.37",
+      "Price": "93.14 USD",
+      "Daily Change": "-0.20%",
+      "Market Cap": "400.68B",
+      "Trailing P/E": "27.31",
       "EPS": "3.41",
       "52W High": "100.56",
       "52W Low": "67.27",
       "50D SMA": "94.25",
       "200D SMA": "85.10",
-      "Volume": "15692960",
-      "3M Avg Volume": "18.36M",
-      "Price/Book": "10.74",
+      "Volume": "18146859",
+      "3M Avg Volume": "18.38M",
+      "Price/Book": "10.72",
       "Dividend Yield": "2.27%",
       "Sector": "Consumer Staples",
-      "Open": "nan",
-      "High": "nan",
-      "Low": "nan",
-      "Close": "nan",
+      "Open": "92.30",
+      "High": "93.53",
+      "Low": "91.69",
+      "Close": "93.14",
       "RS vs Sector ETF": "+2.23%"
     },
     "fundamentals": {
-      "market_cap": "401.50B",
-      "trailing_pe": "27.37",
+      "market_cap": "400.68B",
+      "trailing_pe": "27.31",
       "eps": "3.41",
       "forward_eps": "3.53",
       "earnings_growth": "+8.30% YoY",
-      "price_to_book": "10.74",
+      "price_to_book": "10.72",
       "dividend_yield": "2.27%",
-      "volume": "15692960",
-      "avg_volume_3m": "18.36M",
+      "volume": "18146859",
+      "avg_volume_3m": "18.38M",
       "52w_high": "100.56",
       "52w_low": "67.27",
       "short_float_pct": "1.38%",
@@ -114,7 +114,7 @@
       "analyst_count": "25명",
       "held_by_insiders": "9.91%",
       "held_by_institutions": "68.33%",
-      "implied_volatility": "0.8%"
+      "implied_volatility": "21.6%"
     },
     "earnings_setup": {
       "forward_eps": "3.48 USD/share",
@@ -143,15 +143,15 @@
       "pattern_note": "최근 1개 분기 연속 상회 · 최근 4개 분기 서프라이즈 추세 안정 · 평균 서프라이즈 +0.0%"
     },
     "price_action": {
-      "atr_14d": "1.62",
-      "atr_percent": "1.74%",
-      "relative_volume": "0.85x",
-      "gap_percent": "+0.02%",
-      "price_vs_sma50": "-0.97%",
-      "price_vs_sma200": "+9.67%",
+      "atr_14d": "1.55",
+      "atr_percent": "1.66%",
+      "relative_volume": "0.99x",
+      "gap_percent": "-1.10%",
+      "price_vs_sma50": "-1.17%",
+      "price_vs_sma200": "+9.44%",
       "week52_position": "78%",
       "rs_vs_spy": "N/A",
-      "rs_vs_sector_etf": "-1.73%"
+      "rs_vs_sector_etf": "-0.58%"
     },
     "quarterly_financials": [
       {
@@ -231,11 +231,11 @@
     },
     "options_summary": {
       "expiry": "2026-12-18",
-      "implied_volatility": "0.8%",
-      "atm_call_iv": "0.0%",
-      "atm_put_iv": "1.6%",
+      "implied_volatility": "21.6%",
+      "atm_call_iv": "22.5%",
+      "atm_put_iv": "20.7%",
       "put_call_ratio": "1.19x",
-      "iv_percentile_30d": "48th",
+      "iv_percentile_30d": "5th",
       "tone": "neutral",
       "unusual_activity": "PUT $100, vol 56, OI 대비 127% ; PUT $120, vol 2, OI 대비 200% ; PUT $95, vol 4, OI 대비 100%",
       "oi_change": "N/A"
@@ -390,8 +390,8 @@
       }
     },
     "period_changes": {
-      "7d": "-3.12%",
-      "30d": "-5.84%"
+      "7d": "-3.06%",
+      "30d": "-6.37%"
     },
     "sec_filing_tags": [
       "실적",
@@ -499,5 +499,5 @@
       }
     }
   },
-  "intraday_refreshed_at": "2026-12-16T06:52:45"
+  "intraday_refreshed_at": "2026-12-16T21:59:54"
 }

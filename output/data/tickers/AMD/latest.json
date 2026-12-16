@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "ticker": "AMD",
   "payload": {
     "ticker": "AMD",
@@ -72,36 +72,36 @@
     ],
     "signal_or_takeaway": "매수 관찰 — AI 수요 기대가 유지되나 단기 변동성 확대 | 진입 트리거 466.38 상향 확인 | 목표 482.69/513.98달러 | 손절 347.44달러",
     "data_snapshot": {
-      "Price": "415.79 USD",
-      "Daily Change": "+1.78%",
-      "Market Cap": "688.16B",
-      "Trailing P/E": "88.84",
+      "Price": "454.45 USD",
+      "Daily Change": "+9.30%",
+      "Market Cap": "752.14B",
+      "Trailing P/E": "97.10",
       "EPS": "4.68",
       "52W High": "658.52",
       "52W Low": "188.22",
       "50D SMA": "507.18",
       "200D SMA": "446.85",
-      "Volume": "23622400",
-      "3M Avg Volume": "30.31M",
-      "Price/Book": "9.97",
+      "Volume": "29727769",
+      "3M Avg Volume": "30.44M",
+      "Price/Book": "10.90",
       "Dividend Yield": "0.00%",
       "Sector": "Technology",
-      "Open": "nan",
-      "High": "nan",
-      "Low": "nan",
-      "Close": "nan",
+      "Open": "444.70",
+      "High": "460.44",
+      "Low": "429.73",
+      "Close": "454.45",
       "RS vs Sector ETF": "-0.26%"
     },
     "fundamentals": {
-      "market_cap": "688.16B",
-      "trailing_pe": "88.84",
+      "market_cap": "752.14B",
+      "trailing_pe": "97.10",
       "eps": "4.68",
       "forward_eps": "17.61",
       "earnings_growth": "+93.80% YoY",
-      "price_to_book": "9.97",
+      "price_to_book": "10.90",
       "dividend_yield": "0.00%",
-      "volume": "23622400",
-      "avg_volume_3m": "30.31M",
+      "volume": "29727769",
+      "avg_volume_3m": "30.44M",
       "52w_high": "658.52",
       "52w_low": "188.22",
       "short_float_pct": "2.73%",
@@ -111,7 +111,7 @@
       "analyst_count": "49명",
       "held_by_insiders": "0.45%",
       "held_by_institutions": "75.38%",
-      "implied_volatility": "0.4%"
+      "implied_volatility": "12.8%"
     },
     "earnings_setup": {
       "forward_eps": "13.08 USD/share",
@@ -140,15 +140,15 @@
       "pattern_note": "최근 2개 분기 연속 상회 · 최근 4개 분기 서프라이즈 추세 안정 · 평균 서프라이즈 +0.1%"
     },
     "price_action": {
-      "atr_14d": "32.44",
-      "atr_percent": "7.80%",
-      "relative_volume": "0.78x",
-      "gap_percent": "+0.60%",
-      "price_vs_sma50": "-18.02%",
-      "price_vs_sma200": "-6.95%",
-      "week52_position": "48%",
+      "atr_14d": "30.08",
+      "atr_percent": "6.62%",
+      "relative_volume": "0.98x",
+      "gap_percent": "+6.95%",
+      "price_vs_sma50": "-10.40%",
+      "price_vs_sma200": "+1.70%",
+      "week52_position": "57%",
       "rs_vs_spy": "N/A",
-      "rs_vs_sector_etf": "-11.97%"
+      "rs_vs_sector_etf": "-4.89%"
     },
     "quarterly_financials": [
       {
@@ -221,11 +221,11 @@
     },
     "options_summary": {
       "expiry": "2026-12-16",
-      "implied_volatility": "0.4%",
-      "atm_call_iv": "0.0%",
-      "atm_put_iv": "0.8%",
-      "put_call_ratio": "1.00x",
-      "iv_percentile_30d": "36th",
+      "implied_volatility": "12.8%",
+      "atm_call_iv": "12.2%",
+      "atm_put_iv": "13.4%",
+      "put_call_ratio": "0.95x",
+      "iv_percentile_30d": "2th",
       "tone": "neutral",
       "unusual_activity": "PUT $1010, vol 44, OI 대비 55% ; PUT $1030, vol 29, OI 대비 193% ; PUT $750, vol 40, OI 대비 118%",
       "oi_change": "N/A"
@@ -397,8 +397,8 @@
       }
     },
     "period_changes": {
-      "7d": "-3.01%",
-      "30d": "-21.69%"
+      "7d": "+3.79%",
+      "30d": "-9.88%"
     },
     "sec_filing_tags": [
       "실적",
@@ -506,5 +506,5 @@
       }
     }
   },
-  "intraday_refreshed_at": "2026-12-16T06:52:45"
+  "intraday_refreshed_at": "2026-12-16T21:59:54"
 }

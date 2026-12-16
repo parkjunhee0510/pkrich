@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "date": "2026-12-14",
+  "date": "2026-12-16",
   "ticker": "ORA",
   "payload": {
     "ticker": "ORA",
@@ -75,36 +75,36 @@
     ],
     "signal_or_takeaway": "중립 관찰 — [실적] ORMAT TECHNOLOGIES, INC., 10-Q 분기 실적 관련 보고서를 SEC에 제출 | 진입 트리거 135.90–144.10 | 목표 146.15/150.25 | 손절 SMA50(120.42 USD) (R:R 0.3R)",
     "data_snapshot": {
-      "Price": "84.00 USD",
-      "Daily Change": "-1.23%",
-      "Market Cap": "5.80B",
-      "Trailing P/E": "38.89",
+      "Price": "85.23 USD",
+      "Daily Change": "+1.46%",
+      "Market Cap": "5.89B",
+      "Trailing P/E": "39.46",
       "EPS": "2.16",
       "52W High": "146.39",
       "52W Low": "79.09",
       "50D SMA": "89.13",
       "200D SMA": "106.68",
-      "Volume": "669894",
-      "3M Avg Volume": "960,877",
-      "Price/Book": "1.96",
+      "Volume": "831243",
+      "3M Avg Volume": "953,209",
+      "Price/Book": "1.99",
       "Dividend Yield": "0.56%",
       "Sector": "Utilities",
-      "Open": "nan",
-      "High": "nan",
-      "Low": "nan",
-      "Close": "nan",
+      "Open": "84.73",
+      "High": "85.97",
+      "Low": "84.06",
+      "Close": "85.23",
       "RS vs Sector ETF": "+16.00%"
     },
     "fundamentals": {
-      "market_cap": "5.80B",
-      "trailing_pe": "38.89",
+      "market_cap": "5.89B",
+      "trailing_pe": "39.46",
       "eps": "2.16",
       "forward_eps": "2.60",
       "earnings_growth": "+30.80% YoY",
-      "price_to_book": "1.96",
+      "price_to_book": "1.99",
       "dividend_yield": "0.56%",
-      "volume": "669894",
-      "avg_volume_3m": "960,877",
+      "volume": "831243",
+      "avg_volume_3m": "953,209",
       "52w_high": "146.39",
       "52w_low": "79.09",
       "short_float_pct": "11.14%",
@@ -114,7 +114,7 @@
       "analyst_count": "13명",
       "held_by_insiders": "0.38%",
       "held_by_institutions": "85.79%",
-      "implied_volatility": "1.6%"
+      "implied_volatility": "57.6%"
     },
     "earnings_setup": {
       "forward_eps": "2.49 USD/share",
@@ -143,15 +143,15 @@
       "pattern_note": "최근 1개 분기 연속 상회 · 최근 4개 분기 서프라이즈 추세 안정 · 평균 서프라이즈 +0.2%"
     },
     "price_action": {
-      "atr_14d": "3.33",
-      "atr_percent": "3.97%",
-      "relative_volume": "0.70x",
-      "gap_percent": "+0.00%",
-      "price_vs_sma50": "-5.76%",
-      "price_vs_sma200": "-21.26%",
-      "week52_position": "7%",
+      "atr_14d": "3.15",
+      "atr_percent": "3.70%",
+      "relative_volume": "0.87x",
+      "gap_percent": "+0.87%",
+      "price_vs_sma50": "-4.38%",
+      "price_vs_sma200": "-20.11%",
+      "week52_position": "9%",
       "rs_vs_spy": "N/A",
-      "rs_vs_sector_etf": "-0.18%"
+      "rs_vs_sector_etf": "+0.45%"
     },
     "quarterly_financials": [
       {
@@ -224,11 +224,11 @@
     },
     "options_summary": {
       "expiry": "2026-12-18",
-      "implied_volatility": "1.6%",
-      "atm_call_iv": "3.1%",
-      "atm_put_iv": "0.0%",
-      "put_call_ratio": "1.34x",
-      "iv_percentile_30d": "38th",
+      "implied_volatility": "57.6%",
+      "atm_call_iv": "51.4%",
+      "atm_put_iv": "63.8%",
+      "put_call_ratio": "1.36x",
+      "iv_percentile_30d": "35th",
       "tone": "bearish",
       "unusual_activity": "PUT $140, vol 141, OI 대비 138% ; PUT $130, vol 37, OI 대비 1850% ; CALL $145, vol 10, OI 대비 38%",
       "oi_change": "N/A"
@@ -385,8 +385,8 @@
       }
     },
     "period_changes": {
-      "7d": "-7.22%",
-      "30d": "-6.29%"
+      "7d": "+4.13%",
+      "30d": "-4.58%"
     },
     "sec_filing_tags": [
       "실적",
@@ -494,5 +494,5 @@
       }
     }
   },
-  "intraday_refreshed_at": "2026-12-16T06:52:45"
+  "intraday_refreshed_at": "2026-12-16T21:59:54"
 }
