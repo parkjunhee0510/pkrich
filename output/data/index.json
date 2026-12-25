@@ -30,6 +30,31 @@
     "upcoming_macro_events": [],
     "macro_events": [
       {
+        "event_type": "hormuz_disruption",
+        "severity": "high",
+        "region": "middle_east",
+        "transmission_channels": [
+          "oil",
+          "shipping",
+          "risk_sentiment"
+        ],
+        "affected_sectors": [
+          "Energy",
+          "Industrials",
+          "Consumer Cyclical",
+          "Technology"
+        ],
+        "affected_industries": [
+          "Airlines",
+          "Shipping",
+          "Oil & Gas",
+          "Defense"
+        ],
+        "direction": "mixed",
+        "summary_ko": "호르무즈 해협 차질로 유가와 해상 물류 변동성이 동시에 커질 수 있습니다.",
+        "expires_at": "2026-12-31"
+      },
+      {
         "event_type": "middle_east_escalation",
         "severity": "high",
         "region": "middle_east",
@@ -56,54 +81,28 @@
         "expires_at": "2026-12-29"
       },
       {
-        "event_type": "sanctions_escalation",
-        "severity": "medium",
+        "event_type": "opec_supply_shock",
+        "severity": "high",
         "region": "global",
         "transmission_channels": [
-          "supply_chain",
-          "rates",
+          "oil",
+          "inflation",
           "risk_sentiment"
         ],
         "affected_sectors": [
-          "Technology",
-          "Industrials",
-          "Materials",
-          "Financial"
-        ],
-        "affected_industries": [
-          "Semiconductors",
-          "Electronics",
-          "Defense",
-          "Shipping"
-        ],
-        "direction": "risk_off",
-        "summary_ko": "제재·수출통제 강화는 공급망과 투자심리를 동시에 압박할 수 있습니다.",
-        "expires_at": "2027-01-07"
-      },
-      {
-        "event_type": "shipping_disruption",
-        "severity": "medium",
-        "region": "global",
-        "transmission_channels": [
-          "shipping",
-          "supply_chain",
-          "risk_sentiment"
-        ],
-        "affected_sectors": [
-          "Industrials",
+          "Energy",
           "Consumer Cyclical",
-          "Technology",
-          "Materials"
+          "Industrials",
+          "Utilities"
         ],
         "affected_industries": [
-          "Shipping",
-          "Logistics",
-          "Semiconductors",
-          "Consumer Electronics"
+          "Airlines",
+          "Trucking",
+          "Oil & Gas"
         ],
-        "direction": "risk_off",
-        "summary_ko": "글로벌 해운 차질은 운송비와 재고 리스크를 높여 공급망 민감 업종에 부담입니다.",
-        "expires_at": "2026-12-31"
+        "direction": "mixed",
+        "summary_ko": "OPEC 공급 충격은 에너지 가격과 기대 인플레이션을 다시 자극할 수 있습니다.",
+        "expires_at": "2027-01-03"
       }
     ],
     "us10y": {
@@ -174,9 +173,9 @@
     },
     "btc": {
       "label": "Bitcoin",
-      "level": "49,404.15",
-      "price": "49,404.15",
-      "change": "+0.44%"
+      "level": "49,852.25",
+      "price": "49,852.25",
+      "change": "+1.35%"
     },
     "hyg": {
       "label": "HY Credit ETF",
@@ -17851,8 +17850,8 @@
         "Price": "160.16 USD",
         "Daily Change": "+0.62%",
         "Market Cap": "653.33B",
-        "Trailing P/E": "16.48",
-        "EPS": "9.72",
+        "Trailing P/E": "16.19",
+        "EPS": "9.89",
         "52W High": "188.50",
         "52W Low": "118.27",
         "50D SMA": "166.05",
@@ -17891,8 +17890,8 @@
       ],
       "fundamentals": {
         "market_cap": "653.33B",
-        "trailing_pe": "16.48",
-        "eps": "9.72",
+        "trailing_pe": "16.19",
+        "eps": "9.89",
         "forward_eps": "12.18",
         "earnings_growth": "+1.11% YoY",
         "price_to_book": "2.46",
@@ -18279,7 +18278,7 @@
         "market_cap": "796.25B",
         "trailing_pe": "102.80",
         "eps": "4.68",
-        "forward_eps": "17.64",
+        "forward_eps": "17.61",
         "earnings_growth": "+93.80% YoY",
         "price_to_book": "11.54",
         "dividend_yield": "0.00%",
@@ -19737,8 +19736,8 @@
         "Price": "52.54 USD",
         "Daily Change": "+1.17%",
         "Market Cap": "52.53B",
-        "Trailing P/E": "11.50",
-        "EPS": "4.57",
+        "Trailing P/E": "11.70",
+        "EPS": "4.49",
         "52W High": "67.45",
         "52W Low": "39.45",
         "50D SMA": "56.36",
@@ -19777,8 +19776,8 @@
       ],
       "fundamentals": {
         "market_cap": "52.53B",
-        "trailing_pe": "11.50",
-        "eps": "4.57",
+        "trailing_pe": "11.70",
+        "eps": "4.49",
         "forward_eps": "5.17",
         "earnings_growth": "+1.49% YoY",
         "price_to_book": "1.51",
@@ -20155,7 +20154,7 @@
         "market_cap": "6.15B",
         "trailing_pe": "41.19",
         "eps": "2.16",
-        "forward_eps": "2.57",
+        "forward_eps": "2.61",
         "earnings_growth": "+30.80% YoY",
         "price_to_book": "2.08",
         "dividend_yield": "0.54%",
@@ -20632,7 +20631,7 @@
         "implied_volatility": "77.4%",
         "atm_call_iv": "87.3%",
         "atm_put_iv": "67.6%",
-        "put_call_ratio": "0.37x",
+        "put_call_ratio": "0.36x",
         "iv_percentile_30d": "48th",
         "tone": "neutral",
         "unusual_activity": "CALL $22, vol 84, OI 대비 52% ; PUT $30, vol 50, OI 대비 100% ; CALL $34, vol 26, OI 대비 100%",
@@ -21615,7 +21614,7 @@
         "market_cap": "36.19B",
         "trailing_pe": "81.84",
         "eps": "2.53",
-        "forward_eps": "7.23",
+        "forward_eps": "7.26",
         "earnings_growth": "+98.00% YoY",
         "price_to_book": "18.10",
         "dividend_yield": "0.00%",
@@ -21939,8 +21938,8 @@
         "Price": "252.48 USD",
         "Daily Change": "-0.46%",
         "Market Cap": "13.43B",
-        "Trailing P/E": "105.64",
-        "EPS": "2.39",
+        "Trailing P/E": "106.08",
+        "EPS": "2.38",
         "52W High": "323.25",
         "52W Low": "87.84",
         "50D SMA": "162.83",
@@ -21979,9 +21978,9 @@
       ],
       "fundamentals": {
         "market_cap": "13.43B",
-        "trailing_pe": "105.64",
-        "eps": "2.39",
-        "forward_eps": "10.42",
+        "trailing_pe": "106.08",
+        "eps": "2.38",
+        "forward_eps": "10.59",
         "earnings_growth": "-32.50% YoY",
         "price_to_book": "10.91",
         "dividend_yield": "0.00%",
@@ -24865,7 +24864,7 @@
         "market_cap": "52.26B",
         "trailing_pe": "42.45",
         "eps": "10.25",
-        "forward_eps": "20.67",
+        "forward_eps": "20.57",
         "earnings_growth": "-17.90% YoY",
         "price_to_book": "2.78",
         "dividend_yield": "0.81%",
@@ -25587,7 +25586,7 @@
         "market_cap": "22.59B",
         "trailing_pe": "21.84",
         "eps": "4.51",
-        "forward_eps": "5.79",
+        "forward_eps": "5.81",
         "earnings_growth": "+34.40% YoY",
         "price_to_book": "2.21",
         "dividend_yield": "1.75%",
@@ -25904,8 +25903,8 @@
         "Price": "151.87 USD",
         "Daily Change": "+0.50%",
         "Market Cap": "20.13B",
-        "Trailing P/E": "52.92",
-        "EPS": "2.87",
+        "Trailing P/E": "52.19",
+        "EPS": "2.91",
         "52W High": "162.60",
         "52W Low": "120.54",
         "50D SMA": "148.47",
@@ -25944,9 +25943,9 @@
       ],
       "fundamentals": {
         "market_cap": "20.13B",
-        "trailing_pe": "52.92",
-        "eps": "2.87",
-        "forward_eps": "8.20",
+        "trailing_pe": "52.19",
+        "eps": "2.91",
+        "forward_eps": "8.17",
         "earnings_growth": "+340.23% YoY",
         "price_to_book": "1.48",
         "dividend_yield": "1.58%",
@@ -26269,5 +26268,5 @@
     "output_signal_stats_includes_current_run": true,
     "signal_returns_updated_before_decision": true
   },
-  "intraday_refreshed_at": "2026-12-25T19:31:16"
+  "intraday_refreshed_at": "2026-12-25T23:39:38"
 }
